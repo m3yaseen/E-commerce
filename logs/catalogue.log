@@ -711,3 +711,97 @@
 2025-07-08 19:49:03,673 - INFO - Fetching all catalogues
 2025-07-08 19:49:03,693 - INFO - Fetched 61 catalogues
 2025-07-08 19:49:03,695 - INFO - 127.0.0.1 - - [08/Jul/2025 19:49:03] "GET /api/catalogues HTTP/1.1" 200 -
+2025-08-11 14:11:44,305 - INFO - Starting Flask app
+2025-08-11 14:11:44,424 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://127.0.0.1:5000
+2025-08-11 14:11:44,425 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 14:11:44,430 - INFO -  * Restarting with stat
+2025-08-11 14:11:45,178 - INFO - Starting Flask app
+2025-08-11 14:11:45,225 - WARNING -  * Debugger is active!
+2025-08-11 14:11:45,232 - INFO -  * Debugger PIN: 133-109-287
+2025-08-11 14:11:50,054 - INFO - Serving login page
+2025-08-11 14:11:51,201 - INFO - 127.0.0.1 - - [11/Aug/2025 14:11:51] "GET / HTTP/1.1" 200 -
+2025-08-11 14:11:51,919 - INFO - 127.0.0.1 - - [11/Aug/2025 14:11:51] "GET /script.js HTTP/1.1" 200 -
+2025-08-11 14:11:52,369 - WARNING - 404 Error encountered
+2025-08-11 14:11:52,370 - INFO - 127.0.0.1 - - [11/Aug/2025 14:11:52] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-11 14:11:56,048 - INFO - Login attempt received
+2025-08-11 14:11:57,063 - INFO - Login successful for user: admin
+2025-08-11 14:11:57,065 - INFO - 127.0.0.1 - - [11/Aug/2025 14:11:57] "POST /login HTTP/1.1" 200 -
+2025-08-11 14:11:58,125 - INFO - Serving catalogue page
+2025-08-11 14:11:58,194 - INFO - 127.0.0.1 - - [11/Aug/2025 14:11:58] "[36mGET /catalogue.html HTTP/1.1[0m" 304 -
+2025-08-11 14:11:58,282 - INFO - 127.0.0.1 - - [11/Aug/2025 14:11:58] "GET /style.css HTTP/1.1" 200 -
+2025-08-11 14:11:58,298 - INFO - 127.0.0.1 - - [11/Aug/2025 14:11:58] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-08-11 14:11:58,608 - INFO - Fetching all catalogues
+2025-08-11 14:11:58,677 - INFO - Fetched 61 catalogues
+2025-08-11 14:11:58,681 - INFO - 127.0.0.1 - - [11/Aug/2025 14:11:58] "GET /api/catalogues HTTP/1.1" 200 -
+2025-08-11 14:12:18,001 - INFO - Fetching catalogue with ID: 52
+2025-08-11 14:12:18,017 - INFO - Fetched catalogue: {'catalogue_id': 52, 'name': 'Test Product', 'description': 'Test Description', 'start_date': datetime.date(2025, 1, 1), 'end_date': datetime.date(2025, 12, 31), 'active': 1}
+2025-08-11 14:12:18,021 - INFO - 127.0.0.1 - - [11/Aug/2025 14:12:18] "GET /api/catalogues/52 HTTP/1.1" 200 -
+2025-08-11 14:12:23,213 - INFO - Delete request for catalogue ID 52
+2025-08-11 14:12:24,978 - INFO - Catalogue ID 52 deleted successfully
+2025-08-11 14:12:24,980 - INFO - 127.0.0.1 - - [11/Aug/2025 14:12:24] "DELETE /api/catalogues/52 HTTP/1.1" 200 -
+2025-08-11 14:12:26,711 - INFO - Fetching all catalogues
+2025-08-11 14:12:26,735 - INFO - Fetched 60 catalogues
+2025-08-11 14:12:26,742 - INFO - 127.0.0.1 - - [11/Aug/2025 14:12:26] "GET /api/catalogues HTTP/1.1" 200 -
+2025-08-11 14:12:33,300 - INFO - Fetching all catalogues
+2025-08-11 14:12:33,320 - INFO - Fetched 60 catalogues
+2025-08-11 14:12:33,324 - INFO - 127.0.0.1 - - [11/Aug/2025 14:12:33] "GET /api/catalogues HTTP/1.1" 200 -
+2025-08-11 14:12:34,271 - INFO - 127.0.0.1 - - [11/Aug/2025 14:12:34] "GET /login.html HTTP/1.1" 200 -
+2025-08-11 14:12:34,309 - INFO - 127.0.0.1 - - [11/Aug/2025 14:12:34] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-08-11 14:39:01,143 - INFO - Starting Flask app
+2025-08-11 14:39:01,282 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.220.84:5000
+2025-08-11 14:39:01,283 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-11 14:39:01,288 - INFO -  * Restarting with stat
+2025-08-11 14:39:02,045 - INFO - Starting Flask app
+2025-08-11 14:39:02,140 - WARNING -  * Debugger is active!
+2025-08-11 14:39:02,153 - INFO -  * Debugger PIN: 133-109-287
+2025-08-11 14:39:14,742 - INFO - Serving login page
+2025-08-11 14:39:15,081 - INFO - 127.0.0.1 - - [11/Aug/2025 14:39:15] "[36mGET / HTTP/1.1[0m" 304 -
+2025-08-11 14:39:15,171 - INFO - 127.0.0.1 - - [11/Aug/2025 14:39:15] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-08-11 14:39:15,343 - WARNING - 404 Error encountered
+2025-08-11 14:39:15,365 - INFO - 127.0.0.1 - - [11/Aug/2025 14:39:15] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-11 14:39:18,032 - INFO - Login attempt received
+2025-08-11 14:39:18,447 - INFO - Login successful for user: admin
+2025-08-11 14:39:18,449 - INFO - 127.0.0.1 - - [11/Aug/2025 14:39:18] "POST /login HTTP/1.1" 200 -
+2025-08-11 14:39:19,508 - INFO - Serving catalogue page
+2025-08-11 14:39:19,514 - INFO - 127.0.0.1 - - [11/Aug/2025 14:39:19] "[36mGET /catalogue.html HTTP/1.1[0m" 304 -
+2025-08-11 14:39:19,545 - INFO - 127.0.0.1 - - [11/Aug/2025 14:39:19] "[36mGET /style.css HTTP/1.1[0m" 304 -
+2025-08-11 14:39:19,584 - INFO - 127.0.0.1 - - [11/Aug/2025 14:39:19] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-08-11 14:39:19,680 - INFO - Fetching all catalogues
+2025-08-11 14:39:19,728 - INFO - Fetched 60 catalogues
+2025-08-11 14:39:19,730 - INFO - 127.0.0.1 - - [11/Aug/2025 14:39:19] "GET /api/catalogues HTTP/1.1" 200 -
+2025-08-14 14:12:31,532 - INFO - Starting Flask app
+2025-08-14 14:12:32,032 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.129.95:5000
+2025-08-14 14:12:32,038 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 14:12:32,132 - INFO -  * Restarting with stat
+2025-08-14 14:12:35,359 - INFO - Starting Flask app
+2025-08-14 14:12:35,465 - WARNING -  * Debugger is active!
+2025-08-14 14:12:35,494 - INFO -  * Debugger PIN: 133-109-287
+2025-08-14 14:13:13,927 - INFO - Serving login page
+2025-08-14 14:13:15,261 - INFO - 192.168.129.95 - - [14/Aug/2025 14:13:15] "GET / HTTP/1.1" 200 -
+2025-08-14 14:13:15,970 - INFO - 192.168.129.95 - - [14/Aug/2025 14:13:15] "GET /script.js HTTP/1.1" 200 -
+2025-08-14 14:13:16,177 - WARNING - 404 Error encountered
+2025-08-14 14:13:16,183 - INFO - 192.168.129.95 - - [14/Aug/2025 14:13:16] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-14 14:13:57,777 - INFO - Serving login page
+2025-08-14 14:13:57,779 - INFO - 192.168.129.80 - - [14/Aug/2025 14:13:57] "GET / HTTP/1.1" 200 -
+2025-08-14 14:13:57,875 - INFO - 192.168.129.80 - - [14/Aug/2025 14:13:57] "GET /script.js HTTP/1.1" 200 -
+2025-08-14 14:13:58,102 - WARNING - 404 Error encountered
+2025-08-14 14:13:58,104 - INFO - 192.168.129.80 - - [14/Aug/2025 14:13:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-08-14 14:14:36,115 - INFO - Login attempt received
+2025-08-14 14:14:36,698 - INFO - Login successful for user: admin
+2025-08-14 14:14:36,700 - INFO - 192.168.129.80 - - [14/Aug/2025 14:14:36] "POST /login HTTP/1.1" 200 -
+2025-08-14 14:14:38,048 - INFO - Serving catalogue page
+2025-08-14 14:14:38,139 - INFO - 192.168.129.80 - - [14/Aug/2025 14:14:38] "GET /catalogue.html HTTP/1.1" 200 -
+2025-08-14 14:14:38,506 - INFO - 192.168.129.80 - - [14/Aug/2025 14:14:38] "GET /style.css HTTP/1.1" 200 -
+2025-08-14 14:14:38,532 - INFO - 192.168.129.80 - - [14/Aug/2025 14:14:38] "[36mGET /script.js HTTP/1.1[0m" 304 -
+2025-08-14 14:14:38,766 - INFO - Fetching all catalogues
+2025-08-14 14:14:38,836 - INFO - Fetched 60 catalogues
+2025-08-14 14:14:38,839 - INFO - 192.168.129.80 - - [14/Aug/2025 14:14:38] "GET /api/catalogues HTTP/1.1" 200 -
